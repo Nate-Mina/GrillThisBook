@@ -1,0 +1,6 @@
+{
+  "name": "Redline — Book Grilling & Expansion Studio",
+  "description": "A developmental editing workspace that interrogates your book draft with sharp editorial questions and expands your prose using your answers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
